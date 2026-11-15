@@ -59,9 +59,12 @@
 
 ## ✦ Más proyectos
 
-| | |
-|---|---|
-| **📱 ValorApp** | App móvil con perfiles, valoraciones, comentarios y sorteos. |
+<table>
+  <tr>
+    <td width="33%" valign="top"><h4>📱 ValorApp</h4></td>
+    <td valign="top">App móvil con perfiles, valoraciones, comentarios y sorteos.</td>
+  </tr>
+</table>
 
 ## ✦ Cómo trabajamos
 
