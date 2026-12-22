@@ -27,11 +27,11 @@
     <td width="42%" valign="top">
       <h3>📺 Openviu</h3>
       <p><i>Tu tele. Libre y rápida.</i></p>
-      <p>Un lanzador para <b>Android TV y Google TV</b> que sustituye la pantalla de inicio por una propia: <b>sin anuncios</b>, con diseño de cristal y todo a un botón.</p>
+      <p>Un lanzador para <b>Android TV y Google TV</b> que sustituye la pantalla de inicio por una propia: <b>sin anuncios</b>, con un paisaje que cambia con la hora y el tiempo, y todo a un botón.</p>
       <ul>
+        <li><b>TV abierta</b>: más de 6.700 canales gratuitos de 175 países</li>
         <li>Entradas HDMI con tus consolas y encendido por HDMI-CEC</li>
         <li>Favoritas, buscador propio y centro de control</li>
-        <li>Fondo vivo que cambia con la hora y el clima</li>
         <li>Plex, «Reproduciendo ahora» y saludo al encender</li>
         <li>Instalador para Windows con diseño propio</li>
       </ul>
@@ -51,9 +51,12 @@
 
 <table>
   <tr>
-    <td width="33%"><img alt="Saludo al encender" src="https://raw.githubusercontent.com/BylliaStudio/openviu/main/docs/capturas/saludo.png" width="100%"></td>
-    <td width="33%"><img alt="Menú de una app" src="https://raw.githubusercontent.com/BylliaStudio/openviu/main/docs/capturas/menu-app.png" width="100%"></td>
-    <td width="33%"><img alt="Instalador para Windows" src="https://raw.githubusercontent.com/BylliaStudio/openviu/main/docs/capturas/instalador-listo.png" width="100%"></td>
+    <td width="50%"><img alt="Catálogo de TV abierta" src="https://raw.githubusercontent.com/BylliaStudio/openviu/main/docs/capturas/tv-abierta.png" width="100%"></td>
+    <td width="50%"><img alt="Saludo al encender" src="https://raw.githubusercontent.com/BylliaStudio/openviu/main/docs/capturas/saludo.png" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img alt="Menú de una app" src="https://raw.githubusercontent.com/BylliaStudio/openviu/main/docs/capturas/menu-app.png" width="100%"></td>
+    <td width="50%"><img alt="Instalador para Windows" src="https://raw.githubusercontent.com/BylliaStudio/openviu/main/docs/capturas/instalador-listo.png" width="100%"></td>
   </tr>
 </table>
 
@@ -76,7 +79,7 @@
     </td>
     <td width="33%" valign="top">
       <h4>⚡ Rendimiento primero</h4>
-      Medimos en el hardware real. Openviu va a 60&nbsp;fps en una tele de gama media.
+      Medimos en el hardware real. En una TCL con Google TV, Openviu 0.2.0 usa un 0&nbsp;% de CPU con el inicio quieto (antes, un 42&nbsp;%).
     </td>
     <td width="33%" valign="top">
       <h4>🔒 Privacidad por defecto</h4>
